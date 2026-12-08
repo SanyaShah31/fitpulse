@@ -1,21 +1,28 @@
+
 name: FitPulse CI
 
 on:
   push:
-    branches: [main]
+    branches: [ main ]
+
   pull_request:
-    branches: [main]
+    branches: [ main ]
 
 jobs:
-  check:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
+      - name: Check out code
         uses: actions/checkout@v4
 
-      - name: Check project files
+      - name: List project files
+        run: ls -la
+
+      - name: Check required files
         run: |
-          ls -la
-          test -f plans.html
-          test -f README.md
+          test -f README.md || { echo "README.md is missing"; exit 1; }
+          test -f plans.html || { echo "plans.html is missing"; exit 1; }
+
+      - name: Build message
+        run: echo "FitPulse build passed"
