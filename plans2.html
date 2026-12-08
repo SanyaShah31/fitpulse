@@ -1,0 +1,320 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\sanya>git config --global user.name "sanya"
+
+C:\Users\sanya>git config --global user.email "sanyashah@fitpulse.in"
+
+C:\Users\sanya>git config --global user.name
+sanya
+
+C:\Users\sanya>git config --global user.email
+sanyashah@fitpulse.in
+
+C:\Users\sanya>cd D:
+D:\
+
+C:\Users\sanya>cd ..
+
+C:\Users>cd ..
+
+C:\>cd D:/
+
+C:\>D:
+
+D:\>git config --global user.email
+sanyashah@fitpulse.in
+
+D:\>git config --global user.name
+sanya
+
+D:\>mkdir fitpulse
+
+D:\>cd fitpulse
+
+D:\fitpulse>git init
+Initialized empty Git repository in D:/fitpulse/.git/
+
+D:\fitpulse>git branch -M main
+
+D:\fitpulse>git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+D:\fitpulse>ls -a
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\fitpulse>ls -a
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\fitpulse>dir /a
+ Volume in drive D is New Volume
+ Volume Serial Number is 42DB-B45A
+
+ Directory of D:\fitpulse
+
+07-12-2026  19:25    <DIR>          .
+07-12-2026  19:25    <DIR>          ..
+07-12-2026  19:26    <DIR>          .git
+               0 File(s)              0 bytes
+               3 Dir(s)  232,931,893,248 bytes free
+
+D:\fitpulse>dir /a
+ Volume in drive D is New Volume
+ Volume Serial Number is 42DB-B45A
+
+ Directory of D:\fitpulse
+
+07-12-2026  19:30    <DIR>          .
+07-12-2026  19:25    <DIR>          ..
+07-12-2026  19:26    <DIR>          .git
+07-12-2026  19:31               202 plans.html
+               1 File(s)            202 bytes
+               3 Dir(s)  232,931,893,248 bytes free
+
+D:\fitpulse>dir /a
+ Volume in drive D is New Volume
+ Volume Serial Number is 42DB-B45A
+
+ Directory of D:\fitpulse
+
+07-12-2026  19:34    <DIR>          .
+07-12-2026  19:25    <DIR>          ..
+07-12-2026  19:34                45 .env
+07-12-2026  19:26    <DIR>          .git
+07-12-2026  19:34                 4 .gitignore
+07-12-2026  19:31               202 plans.html
+07-12-2026  19:32                65 README.md
+               4 File(s)            316 bytes
+               3 Dir(s)  232,931,893,248 bytes free
+
+D:\fitpulse>cat .gitignmore
+'cat' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\fitpulse>cat .gitignore
+'cat' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\fitpulse>type .gitignore
+.env
+D:\fitpulse>git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        README.md
+        plans.html
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+D:\fitpulse>git add README.md .gitignore
+
+D:\fitpulse>git commit -m "FP-101: add README and .gitignore"
+[main (root-commit) bbad43e] FP-101: add README and .gitignore
+ 2 files changed, 4 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+
+D:\fitpulse>git add plans.html
+
+D:\fitpulse>git commit -m "FP-101: add plans.html"
+[main ced0cb1] FP-101: add plans.html
+ 1 file changed, 11 insertions(+)
+ create mode 100644 plans.html
+
+D:\fitpulse>git log --online
+fatal: unrecognized argument: --online
+
+D:\fitpulse>git log --oneline
+ced0cb1 (HEAD -> main) FP-101: add plans.html
+bbad43e FP-101: add README and .gitignore
+
+D:\fitpulse>git remote add origin https://github.com/SanyaShah31/fitpulse.git
+
+D:\fitpulse>git remote -v
+origin  https://github.com/SanyaShah31/fitpulse.git (fetch)
+origin  https://github.com/SanyaShah31/fitpulse.git (push)
+
+D:\fitpulse>git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (7/7), 680 bytes | 340.00 KiB/s, done.
+Total 7 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/SanyaShah31/fitpulse.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+D:\fitpulse>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+D:\fitpulse>git switch -c feature/yearly-plan
+Switched to a new branch 'feature/yearly-plan'
+
+D:\fitpulse>git branch
+* feature/yearly-plan
+  main
+
+D:\fitpulse>git status --short
+
+D:\fitpulse>git diff
+
+D:\fitpulse>git status --short
+ M plans.html
+
+D:\fitpulse>git diff
+diff --git a/plans.html b/plans.html
+index cb92ee8..0875d58 100644
+--- a/plans.html
++++ b/plans.html
+@@ -6,6 +6,7 @@
+ <ul>
+ <li>Monthly - Rs 1,200</li>
+ <li>Quarterly - Rs 3,300</li>
++<li>Yearly - Rs 11,000</li>
+ </ul>
+ </body>
+ </html>
+\ No newline at end of file
+
+D:\fitpulse>git add plans.html
+
+D:\fitpulse>git commit -m "FP-102: yearly plan"
+[feature/yearly-plan 596311a] FP-102: yearly plan
+ 1 file changed, 1 insertion(+)
+
+D:\fitpulse>git push -u origin feature/yearly-plan
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 326 bytes | 326.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+remote:
+remote: Create a pull request for 'feature/yearly-plan' on GitHub by visiting:
+remote:      https://github.com/SanyaShah31/fitpulse/pull/new/feature/yearly-plan
+remote:
+To https://github.com/SanyaShah31/fitpulse.git
+ * [new branch]      feature/yearly-plan -> feature/yearly-plan
+branch 'feature/yearly-plan' set up to track 'origin/feature/yearly-plan'.
+
+D:\fitpulse>git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+D:\fitpulse>git pull origin main
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 911 bytes | 455.00 KiB/s, done.
+From https://github.com/SanyaShah31/fitpulse
+ * branch            main       -> FETCH_HEAD
+   ced0cb1..21ac654  main       -> origin/main
+Updating ced0cb1..21ac654
+Fast-forward
+ plans.html | 1 +
+ 1 file changed, 1 insertion(+)
+
+D:\fitpulse>git branch -d feature/yearly-plan
+Deleted branch feature/yearly-plan (was 596311a).
+
+D:\fitpulse>git push origin --delete feature/yearly-plan
+To https://github.com/SanyaShah31/fitpulse.git
+ - [deleted]         feature/yearly-plan
+
+D:\fitpulse>git log --oneline --graph --all
+*   21ac654 (HEAD -> main, origin/main) Merge pull request #1 from SanyaShah31/feature/yearly-plan
+|\
+| * 596311a FP-102: yearly plan
+|/
+* ced0cb1 FP-101: add plans.html
+* bbad43e FP-101: add README and .gitignore
+
+D:\fitpulse>mkdir -p .github/workflows
+The syntax of the command is incorrect.
+
+D:\fitpulse>mkdir .github
+
+D:\fitpulse>mkdir .github\workflow
+
+D:\fitpulse>notepad .github\workflows\ci.yml
+
+D:\fitpulse>notepad .github\workflows\ci.yml
+
+D:\fitpulse>ls .github/workflow
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\fitpulse>git add .github/workflow/ci.yml
+
+D:\fitpulse>git commit -m "FP-103: add ci workflow"
+[main d79e480] FP-103: add ci workflow
+ 1 file changed, 21 insertions(+)
+ create mode 100644 .github/workflow/ci.yml
+
+D:\fitpulse>git push
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (5/5), 628 bytes | 628.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/SanyaShah31/fitpulse.git
+   21ac654..d79e480  main -> main
+
+D:\fitpulse>git log --oneline --graph --all
+* d79e480 (HEAD -> main, origin/main) FP-103: add ci workflow
+*   21ac654 Merge pull request #1 from SanyaShah31/feature/yearly-plan
+|\
+| * 596311a FP-102: yearly plan
+|/
+* ced0cb1 FP-101: add plans.html
+* bbad43e FP-101: add README and .gitignore
+
+D:\fitpulse>  git mv plans.html old-plans.html
+    git commit -m "FP-103: test failing check"
+    git push
+To https://github.com/pruthvi-dev/fitpulse.
+    see error : github.com/pruthvi-dev/fitpulse/actions
+     git mv old-plans.html plans.html
+     git commit -m "FP-103: restore plans.html"
+    git push
+WHAT THE EXAMINER CHECKS
+Illustration — Actions tab, workflow run #2 (failed)
+pruthvi@devops-lab:~/fitpulse$ git mv old-plans.html plans.html
+pruthvi@devops-lab:~/fitpulse$ git commit -m "FP-103: restore plans.html"
+[main 74d1284] FP-103: restore plans.html
+1 file changed, 0 insertions(+), 0 deletions(-)
+rename old-plans.html => plans.html (100%)
+pruthvi@devops-lab:~/fitpulse$ git push
+To https://github.com/pruthvi-dev/fitpulse.git
+58ed0e2..74d1284  main -> main
+Q1 — 
+git config shows name and email; 
+fitpulse has two commits; 
+.env is not on GitHub; 
+shows origin.
+Q2 — PR #1 titled "FP-102: Yearly plan" with a review comment and merged into 
+git remote -v
+main ; feature branch deleted;
+graph shows the merge.
+Q3 — 
+.github/workflows/fitpulse-ci.yml exists; one green run and one red run in the Actions tab, with the
+reason "plans.html is missing".
+    
